@@ -1,0 +1,4 @@
+com\combate\controller\GameStompController.class
+com\combate\service\GameService.class
+com\combate\CombateApplication.class
+com\combate\config\WsConfig.class
